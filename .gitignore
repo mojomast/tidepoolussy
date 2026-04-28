@@ -1,0 +1,22 @@
+# Rust build outputs
+/target/
+target/
+
+# Cargo local lock/build artifacts for scaffolded app builds
+Cargo.lock
+*.rs.bk
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS/cache artifacts
+.DS_Store
+Thumbs.db
+.cache/
+
+# Tournament local marker
+.built
